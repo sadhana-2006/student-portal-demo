@@ -1,0 +1,5 @@
+Basic idea for student portal application
+-Managing academics
+-communication
+-Attendance percentage
+-Fee due
